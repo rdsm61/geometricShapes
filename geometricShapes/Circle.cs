@@ -8,7 +8,7 @@ namespace geometricShapes
 {
     class Circle : Shape
     {
-        private double radius;
+        public double radius { get; set; }
 
         public Circle(string name, double radius) : base(name)
         {

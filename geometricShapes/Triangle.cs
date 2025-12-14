@@ -9,7 +9,22 @@ namespace geometricShapes
     class Triangle : Shape, IRotate
     {
         private double[] sides = new double[3];
+        public double side1 { get { return sides[0]; } set { side1 = sides[0]; } }
+        public double side2 { get { return sides[1]; } set { side1 = sides[1]; } }
+        public double side3 { get { return sides[2]; } set { side1 = sides[2]; } }
+        //public double[] sides
+        //{
+        //    get
+        //    { return new double[3]; }
 
+        //    set
+        //    {
+        //        for (int i = 0; i < 3; i++)
+        //        {
+        //            sides[i] = 5;
+        //        }
+        //    }
+        //}
         public Triangle(string name, double[] sides) : base(name)
         {
             int i = 0;

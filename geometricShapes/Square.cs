@@ -5,7 +5,7 @@ namespace geometricShapes
 {
     class Square : Shape, IRotate
     {
-        private double side;
+        public double side { get; set; }
 
         public Square(string name, double side) : base(name)
         {
